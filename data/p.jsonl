@@ -1,46 +1,50 @@
-{"name": "p-cancelable", "version": "4.0.1"}
-{"name": "p-event", "version": "8.0.1"}
-{"name": "p-finally", "version": "3.0.0"}
-{"name": "p-is-promise", "version": "4.0.0"}
-{"name": "p-limit", "version": "7.3.3", "main": true}
-{"name": "p-timeout", "version": "8.0.0"}
-{"name": "package-json-from-dist", "version": "1.0.1"}
+{"name": "p-cancelable", "version": "5.0.0", "main": true, "renderer": true}
+{"name": "p-event", "version": "8.0.2", "main": true, "renderer": true}
+{"name": "p-finally", "version": "3.0.0", "main": true, "renderer": true}
+{"name": "p-is-promise", "version": "4.0.0", "main": true, "renderer": true}
+{"name": "p-limit", "version": "7.3.3", "main": true, "renderer": true}
+{"name": "p-queue", "version": "10.0.0", "main": true, "renderer": true}
+{"name": "p-timeout", "version": "8.0.0", "main": true, "renderer": true}
+{"name": "package-json-from-dist", "version": "1.0.1", "main": true}
 {"name": "pako", "version": "3.0.2", "main": true, "renderer": true}
-{"name": "papaparse", "version": "5.7.0"}
-{"name": "path", "version": "0.12.7", "main": true}
-{"name": "path-is-absolute", "version": "2.0.0"}
-{"name": "path-key", "version": "4.0.0"}
-{"name": "path-scurry", "version": "2.0.2"}
-{"name": "peerjs", "version": "1.5.5"}
-{"name": "pend", "version": "1.2.0"}
-{"name": "perfect-scrollbar", "version": "1.5.6"}
+{"name": "papaparse", "version": "5.7.0", "main": true, "renderer": true}
+{"name": "parse5", "version": "8.1.1", "main": true, "renderer": true}
+{"name": "path-is-absolute", "version": "2.0.0", "main": true, "renderer": true}
+{"name": "path-key", "version": "4.0.0", "main": true, "renderer": true}
+{"name": "pdf-lib", "version": "1.17.1", "main": true, "renderer": true}
+{"name": "pdfjs-lib-custom", "version": "4.10.41", "main": true, "renderer": true}
+{"name": "peerjs", "version": "1.5.5", "main": true, "renderer": true}
+{"name": "pend", "version": "1.2.0", "main": true, "renderer": true}
+{"name": "perfect-scrollbar", "version": "1.5.6", "renderer": true}
 {"name": "pg-hstore", "version": "2.3.4", "main": true}
-{"name": "phone", "version": "3.1.72"}
-{"name": "picomatch", "version": "4.0.7", "main": true}
-{"name": "pify", "version": "6.1.0"}
+{"name": "photo-sphere-viewer", "version": "4.8.1", "renderer": true}
+{"name": "picomatch", "version": "4.0.7", "main": true, "renderer": true}
+{"name": "pify", "version": "6.1.0", "main": true, "renderer": true}
 {"name": "pinia", "version": "4.1.0", "main": true, "renderer": true}
-{"name": "pinia-plugin-persistedstate", "version": "4.7.1"}
-{"name": "pinkie", "version": "2.0.4", "main": true}
-{"name": "pinkie-promise", "version": "2.0.1", "main": true}
-{"name": "pinyin", "version": "4.0.0"}
-{"name": "pinyin-pro", "version": "3.29.5"}
-{"name": "pixi.js-legacy", "version": "7.4.3"}
-{"name": "@pixi/filter-drop-shadow", "version": "5.2.0", "renderer": true}
+{"name": "pinia-plugin-persistedstate", "version": "4.7.1", "main": true, "renderer": true}
+{"name": "pinkie-promise", "version": "2.0.1", "main": true, "renderer": true}
+{"name": "pinyin", "version": "4.0.0", "main": true, "renderer": true}
+{"name": "pinyin-pro", "version": "3.29.5", "main": true, "renderer": true}
+{"name": "pixi-spine", "version": "4.0.6", "renderer": true}
+{"name": "pixi.js-legacy", "version": "7.4.3", "renderer": true}
 {"name": "@pixi/filter-pixelate", "version": "5.1.1", "renderer": true}
 {"name": "@pixi/filter-twist", "version": "5.1.1", "renderer": true}
-{"name": "@pkgjs/parseargs", "version": "0.11.0", "main": true}
+{"name": "pizzip", "version": "3.3.0", "main": true, "renderer": true}
+{"name": "pl-table", "version": "2.7.5", "renderer": true}
 {"name": "plist", "version": "5.0.0", "main": true, "renderer": true}
-{"name": "posthtml", "version": "0.16.7"}
-{"name": "pptx-preview", "version": "1.0.7"}
-{"name": "pptxgenjs", "version": "4.0.1"}
+{"name": "@popperjs/core", "version": "2.11.8", "renderer": true}
+{"name": "pptx-preview", "version": "1.0.7", "renderer": true}
+{"name": "pptxgenjs", "version": "4.0.1", "main": true, "renderer": true}
 {"name": "prepend-http", "version": "4.0.0", "main": true, "renderer": true}
-{"name": "prism-react-renderer", "version": "2.4.1"}
-{"name": "process", "version": "0.11.10"}
-{"name": "process-nextick-args", "version": "2.0.1", "main": true}
-{"name": "prop-types", "version": "15.8.1"}
-{"name": "proto-list", "version": "1.2.4"}
+{"name": "prettier", "version": "3.10.1", "main": true, "renderer": true}
+{"name": "prism-react-renderer", "version": "2.4.1", "main": true, "renderer": true}
+{"name": "prismjs", "version": "1.30.0", "main": true, "renderer": true}
+{"name": "process", "version": "0.11.10", "main": true, "renderer": true}
+{"name": "process-nextick-args", "version": "2.0.1", "main": true, "renderer": true}
+{"name": "promise", "version": "8.3.0", "main": true, "renderer": true}
+{"name": "prop-types", "version": "15.8.1", "main": true, "renderer": true}
+{"name": "proto-list", "version": "1.2.4", "main": true, "renderer": true}
 {"name": "protobufjs", "version": "8.8.1", "main": true, "renderer": true}
-{"name": "proxy-from-env", "version": "2.1.0"}
-{"name": "psdjs-mod", "version": "3.3.13-mod.1"}
 {"name": "psl", "version": "1.15.0", "main": true, "renderer": true}
-{"name": "punycode", "version": "2.3.1"}
+{"name": "punycode", "version": "2.3.1", "main": true, "renderer": true}
+{"name": "pupa", "version": "3.3.0", "main": true, "renderer": true}

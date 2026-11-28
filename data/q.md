@@ -4,14 +4,14 @@
 
 | 包名 | 版本 | 进程 |
 |------|------|------|
-| `q` | 1.5.1 | — |
-| `qrcode` | 1.5.4 | 主进程 |
-| `qrcode-reader` | 1.0.4 | — |
-| `qrcode.react` | 4.2.0 | — |
-| `qrcode.vue` | 3.11.0 | — |
+| `q` | 1.5.1 | 主进程、渲染进程 |
+| `qiniu-js` | 3.4.4 | 主进程、渲染进程 |
+| `qrcode-reader` | 1.0.4 | 主进程、渲染进程 |
+| `qrcode.react` | 4.2.0 | 主进程、渲染进程 |
+| `qrcode.vue` | 3.11.0 | 渲染进程 |
 | `qs` | 6.16.1 | 主进程、渲染进程 |
-| `query-string` | 9.5.1 | 主进程 |
-| `querystringify` | 2.2.0 | — |
-| `queue-microtask` | 1.2.3 | — |
+| `query-string` | 10.0.0 | 主进程、渲染进程 |
+| `querystringify` | 2.2.0 | 主进程、渲染进程 |
+| `queue-microtask` | 1.2.3 | 主进程、渲染进程 |
 | `quill` | 2.0.3 | 渲染进程 |
-| `quill-delta` | 5.1.0 | — |
+| `quill-delta` | 5.1.0 | 主进程、渲染进程 |

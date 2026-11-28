@@ -1,29 +1,32 @@
-# 字母 J 开头的兼容包（23 个）
+# 字母 J 开头的兼容包（26 个）
 
 > [← 返回首页](../README.md)
 
 | 包名 | 版本 | 进程 |
 |------|------|------|
-| `jackspeak` | 4.2.3 | — |
-| `jpeg-js` | 0.4.4 | — |
 | `jquery` | 4.0.0 | 主进程、渲染进程 |
-| `js-base64` | 3.9.4 | — |
+| `js-base64` | 3.9.4 | 主进程、渲染进程 |
+| `js-cookie` | 3.0.8 | 渲染进程 |
 | `js-md5` | 0.9.2 | 主进程、渲染进程 |
+| `js-sha256` | 1.0.0 | 主进程、渲染进程 |
+| `js-sls-logger` | 2.0.2 | 渲染进程 |
 | `js-yaml` | 5.5.0 | 主进程、渲染进程 |
-| `jsbn` | 1.1.0 | — |
+| `jsbn` | 1.1.0 | 主进程、渲染进程 |
 | `jschardet` | 4.0.0 | 主进程、渲染进程 |
-| `jsencrypt` | 3.5.4 | — |
-| `json-bigint` | 1.0.0 | — |
-| `json-buffer` | 3.0.1 | — |
-| `json-schema` | 0.4.0 | — |
-| `json-schema-traverse` | 1.0.0 | 主进程 |
-| `json-schema-typed` | 9.0.0 | — |
-| `json-stringify-safe` | 5.0.1 | — |
+| `jsencrypt` | 3.5.4 | 主进程、渲染进程 |
+| `jsgif` | 1.0.2 | 渲染进程 |
+| `json-schema` | 0.4.0 | 主进程、渲染进程 |
+| `json-schema-traverse` | 1.0.0 | 主进程、渲染进程 |
+| `json-schema-typed` | 9.0.0 | 主进程、渲染进程 |
+| `json-stringify-safe` | 5.0.1 | 主进程、渲染进程 |
 | `json5` | 2.2.3 | 主进程、渲染进程 |
 | `jsonfile` | 6.2.1 | 主进程 |
+| `jsonpath` | 1.3.0 | 主进程、渲染进程 |
 | `jsonrepair` | 3.15.0 | 主进程、渲染进程 |
-| `jspack` | 0.0.4 | — |
-| `jsprim` | 2.0.2 | — |
-| `jsqr` | 1.4.0 | — |
+| `jspack` | 0.0.4 | 主进程、渲染进程 |
+| `jspdf` | 4.2.1 | 主进程、渲染进程 |
+| `jsplumb` | 2.15.6 | 渲染进程 |
+| `jsprim` | 2.0.2 | 主进程、渲染进程 |
+| `jsqr` | 1.4.0 | 主进程、渲染进程 |
 | `jszip` | 3.10.2 | 主进程、渲染进程 |
-| `jwt-decode` | 4.0.0 | — |
+| `jwt-decode` | 4.0.0 | 主进程、渲染进程 |

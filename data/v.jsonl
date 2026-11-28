@@ -1,32 +1,53 @@
-{"name": "v-click-outside", "version": "3.2.0"}
+{"name": "v-charts", "version": "1.19.0", "renderer": true}
+{"name": "v-click-outside", "version": "3.2.0", "renderer": true}
+{"name": "v-viewer", "version": "5.0.0", "renderer": true}
+{"name": "v8-compile-cache", "version": "2.4.0", "main": true}
 {"name": "v8-inspect-profiler", "version": "0.1.1", "main": true}
-{"name": "vconsole", "version": "3.15.1"}
-{"name": "vditor", "version": "4.0.1"}
-{"name": "verror", "version": "1.10.1"}
-{"name": "viewerjs", "version": "1.15.2"}
-{"name": "@vitalets/google-translate-api", "version": "9.2.1", "main": true}
-{"name": "vscode-languageserver-types", "version": "3.18.5"}
+{"name": "validator", "version": "13.15.35", "main": true, "renderer": true}
+{"name": "vconsole", "version": "3.15.1", "renderer": true}
+{"name": "vddl", "version": "0.7.1", "renderer": true}
+{"name": "vditor", "version": "4.0.1", "renderer": true}
+{"name": "velocity-animate", "version": "1.5.2", "renderer": true}
+{"name": "video.js", "version": "10.4.0", "main": true, "renderer": true}
+{"name": "viewerjs", "version": "1.15.2", "renderer": true}
+{"name": "@vitalets/google-translate-api", "version": "9.2.1", "main": true, "renderer": true}
+{"name": "vscode-languageserver-types", "version": "3.18.5", "main": true, "renderer": true}
 {"name": "vscode-regexpp", "version": "3.1.0", "main": true, "renderer": true}
 {"name": "vscode-uri", "version": "3.2.0", "main": true, "renderer": true}
 {"name": "@vscode/iconv-lite-umd", "version": "0.7.1", "main": true, "renderer": true}
 {"name": "@vscode/spdlog", "version": "0.15.8", "main": true}
 {"name": "@vscode/sqlite3", "version": "5.1.12-vscode", "main": true}
-{"name": "@vscode/vscode-languagedetection", "version": "1.0.23", "main": true}
-{"name": "vue-advanced-cropper", "version": "2.8.9"}
-{"name": "vue-concise-slider", "version": "4.2.5"}
+{"name": "vue-advanced-cropper", "version": "2.8.9", "renderer": true}
+{"name": "vue-aplayer", "version": "1.6.1", "renderer": true}
+{"name": "vue-at", "version": "3.0.0-alpha.3", "renderer": true}
+{"name": "vue-awesome-swiper", "version": "5.0.1", "renderer": true}
+{"name": "vue-baidu-map", "version": "0.21.22", "renderer": true}
+{"name": "vue-beauty", "version": "2.0.0-beta.19", "renderer": true}
+{"name": "vue-better-calendar", "version": "1.3.2", "renderer": true}
+{"name": "vue-calendar-component", "version": "2.8.2", "renderer": true}
+{"name": "vue-concise-slider", "version": "4.2.5", "renderer": true}
 {"name": "vue-demi", "version": "0.14.10", "main": true, "renderer": true}
-{"name": "vue-dk-toast", "version": "3.2.1"}
-{"name": "vue-draggable-next", "version": "2.3.0"}
-{"name": "vue-echarts", "version": "8.3.2"}
+{"name": "vue-dk-toast", "version": "3.2.1", "renderer": true}
+{"name": "vue-draggable-next", "version": "2.3.0", "renderer": true}
+{"name": "vue-echarts", "version": "8.3.2", "renderer": true}
+{"name": "vue-fullcalendar", "version": "1.0.9", "renderer": true}
 {"name": "vue-i18n", "version": "11.4.16", "main": true, "renderer": true}
-{"name": "vue-observe-visibility", "version": "1.0.0"}
+{"name": "vue-imageview", "version": "3.1.9", "renderer": true}
+{"name": "vue-infinite-scroll", "version": "2.0.2", "renderer": true}
+{"name": "vue-observe-visibility", "version": "1.0.0", "renderer": true}
 {"name": "@vue-office/docx", "version": "1.6.3", "main": true, "renderer": true}
 {"name": "@vue-office/excel", "version": "1.7.14", "main": true, "renderer": true}
-{"name": "vue-resize", "version": "1.0.1"}
+{"name": "vue-quill-editor", "version": "3.0.6", "renderer": true}
+{"name": "vue-resize", "version": "1.0.1", "renderer": true}
 {"name": "vue-router", "version": "5.4.0", "renderer": true}
+{"name": "vue-runtime-helpers", "version": "1.1.2", "main": true, "renderer": true}
+{"name": "vue-touch", "version": "1.1.0", "renderer": true}
+{"name": "vue-video-player", "version": "6.0.0", "renderer": true}
 {"name": "vue-virtual-scroller", "version": "3.0.5", "renderer": true}
-{"name": "vue3-lazyload", "version": "0.4.2"}
-{"name": "vuedraggable", "version": "2.24.3"}
+{"name": "vue2-datepicker", "version": "3.11.1", "main": true, "renderer": true}
+{"name": "vue2-transitions", "version": "0.3.0", "renderer": true}
+{"name": "vue3-lazyload", "version": "0.4.2", "renderer": true}
+{"name": "vuedraggable", "version": "2.24.3", "renderer": true}
 {"name": "@vueuse/components", "version": "15.0.0", "renderer": true}
 {"name": "@vueuse/core", "version": "15.0.0", "main": true, "renderer": true}
 {"name": "@vueuse/shared", "version": "15.0.0", "main": true, "renderer": true}

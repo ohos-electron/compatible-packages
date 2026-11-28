@@ -1,25 +1,25 @@
 {"name": "hammerjs", "version": "2.0.8", "renderer": true}
-{"name": "har-schema", "version": "2.0.0", "main": true}
-{"name": "har-validator", "version": "5.1.5", "main": true}
-{"name": "has", "version": "1.0.4", "main": true}
+{"name": "har-schema", "version": "2.0.0", "main": true, "renderer": true}
+{"name": "har-validator", "version": "5.1.5", "main": true, "renderer": true}
+{"name": "has", "version": "1.0.4", "main": true, "renderer": true}
 {"name": "has-flag", "version": "5.0.1", "main": true}
-{"name": "has-proto", "version": "1.2.0", "main": true}
-{"name": "has-symbol-support-x", "version": "2.1.2"}
-{"name": "has-symbols", "version": "1.1.0", "main": true}
-{"name": "has-to-string-tag-x", "version": "2.1.2"}
-{"name": "has-tostringtag", "version": "1.0.2"}
-{"name": "hasha", "version": "7.0.0"}
-{"name": "hasown", "version": "2.0.4"}
+{"name": "has-proto", "version": "1.2.0", "main": true, "renderer": true}
+{"name": "has-symbol-support-x", "version": "2.1.2", "main": true, "renderer": true}
+{"name": "has-to-string-tag-x", "version": "2.1.2", "main": true, "renderer": true}
+{"name": "has-tostringtag", "version": "1.0.2", "main": true, "renderer": true}
+{"name": "hasha", "version": "7.0.0", "main": true}
+{"name": "hasown", "version": "2.0.4", "main": true, "renderer": true}
 {"name": "@hello-pangea/dnd", "version": "18.0.1", "renderer": true}
-{"name": "highlight.js", "version": "11.12.0", "main": true}
-{"name": "history", "version": "5.3.0"}
-{"name": "hotkeys-js", "version": "4.0.8"}
-{"name": "howler", "version": "2.2.4"}
-{"name": "html-to-image", "version": "1.11.13"}
-{"name": "html2canvas", "version": "1.4.1"}
-{"name": "htmldiff-js", "version": "1.0.5"}
-{"name": "http-cache-semantics", "version": "4.3.0"}
-{"name": "http-proxy", "version": "1.18.1"}
+{"name": "@hellowuxin/mindmap", "version": "2.1.4", "renderer": true}
+{"name": "highlight.js", "version": "11.12.0", "main": true, "renderer": true}
+{"name": "history", "version": "5.3.0", "main": true, "renderer": true}
+{"name": "hotkeys-js", "version": "4.0.8", "main": true, "renderer": true}
+{"name": "howler", "version": "2.2.4", "main": true, "renderer": true}
+{"name": "html-to-image", "version": "1.11.13", "main": true, "renderer": true}
+{"name": "html2canvas", "version": "1.4.1", "renderer": true}
+{"name": "htmldiff-js", "version": "1.0.5", "main": true, "renderer": true}
+{"name": "http", "version": "0.0.1-security", "main": true}
+{"name": "http-cache-semantics", "version": "4.3.0", "main": true, "renderer": true}
+{"name": "http-proxy", "version": "1.18.1", "main": true}
 {"name": "http-proxy-agent", "version": "9.1.0", "main": true}
-{"name": "http-proxy-middleware", "version": "4.2.1"}
 {"name": "https-proxy-agent", "version": "9.1.0", "main": true}

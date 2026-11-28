@@ -4,7 +4,7 @@
 
 ## 📊 统计摘要
 
-> 更新日期：2026-11-07 | 兼容包总数：**749**
+> 更新日期：2026-11-28 | 兼容包总数：**824**
 
 ## 🔍 在线查询
 
@@ -14,32 +14,32 @@
 
 | 字母 | 包数量 | 浏览表格 |
 |------|--------|---------|
-| A | 34 | [A](data/a.md) |
-| B | 26 | [B](data/b.md) |
-| C | 53 | [C](data/c.md) |
-| D | 37 | [D](data/d.md) |
-| E | 47 | [E](data/e.md) |
-| F | 21 | [F](data/f.md) |
-| G | 13 | [G](data/g.md) |
+| A | 37 | [A](data/a.md) |
+| B | 30 | [B](data/b.md) |
+| C | 50 | [C](data/c.md) |
+| D | 39 | [D](data/d.md) |
+| E | 48 | [E](data/e.md) |
+| F | 23 | [F](data/f.md) |
+| G | 17 | [G](data/g.md) |
 | H | 25 | [H](data/h.md) |
-| I | 35 | [I](data/i.md) |
-| J | 23 | [J](data/j.md) |
-| K | 5 | [K](data/k.md) |
-| L | 29 | [L](data/l.md) |
-| M | 56 | [M](data/m.md) |
-| N | 21 | [N](data/n.md) |
-| O | 10 | [O](data/o.md) |
-| P | 46 | [P](data/p.md) |
+| I | 30 | [I](data/i.md) |
+| J | 26 | [J](data/j.md) |
+| K | 7 | [K](data/k.md) |
+| L | 30 | [L](data/l.md) |
+| M | 63 | [M](data/m.md) |
+| N | 20 | [N](data/n.md) |
+| O | 19 | [O](data/o.md) |
+| P | 50 | [P](data/p.md) |
 | Q | 11 | [Q](data/q.md) |
-| R | 55 | [R](data/r.md) |
-| S | 68 | [S](data/s.md) |
-| T | 42 | [T](data/t.md) |
-| U | 21 | [U](data/u.md) |
-| V | 34 | [V](data/v.md) |
+| R | 58 | [R](data/r.md) |
+| S | 72 | [S](data/s.md) |
+| T | 50 | [T](data/t.md) |
+| U | 26 | [U](data/u.md) |
+| V | 55 | [V](data/v.md) |
 | W | 10 | [W](data/w.md) |
-| X | 16 | [X](data/x.md) |
+| X | 18 | [X](data/x.md) |
 | Y | 7 | [Y](data/y.md) |
-| Z | 4 | [Z](data/z.md) |
+| Z | 3 | [Z](data/z.md) |
 
 > 💡 在表格页面中可使用浏览器 `Ctrl+F` 搜索包名。
 
@@ -83,6 +83,7 @@ const packages = fs.readFileSync('data/l.jsonl', 'utf8')
 ```
 
 每条记录有 `name`、`version`；已确认可在对应进程使用时，还有 `"main": true`（主进程）/ `"renderer": true`（渲染进程）。没有这两个字段表示进程未标注，不代表不兼容。
+导入时，进程列的「是」和「可用」均识别为已确认可用，其他值不生成兼容标记。
 
 ## 🔧 数据更新
 

@@ -1,68 +1,72 @@
 {"name": "safe-buffer", "version": "5.2.1", "main": true}
-{"name": "safe-json-stringify", "version": "1.2.0"}
-{"name": "safe-stable-stringify", "version": "3.0.0"}
-{"name": "safer-buffer", "version": "2.1.2", "main": true}
+{"name": "safe-json-stringify", "version": "1.2.0", "main": true, "renderer": true}
+{"name": "safe-stable-stringify", "version": "3.0.0", "main": true, "renderer": true}
+{"name": "safer-buffer", "version": "2.1.2", "main": true, "renderer": true}
 {"name": "sanitize-filename", "version": "1.6.4", "main": true}
 {"name": "sax", "version": "1.6.1", "main": true, "renderer": true}
-{"name": "scheduler", "version": "0.28.0"}
-{"name": "scrollparent", "version": "2.1.0"}
-{"name": "semi-ui", "version": "2.42.5"}
-{"name": "semver", "version": "7.8.5", "main": true}
+{"name": "scheduler", "version": "0.28.0", "main": true, "renderer": true}
+{"name": "script-loader", "version": "0.7.2", "main": true, "renderer": true}
+{"name": "scrollparent", "version": "2.1.0", "renderer": true}
+{"name": "semi-ui", "version": "2.42.5", "renderer": true}
+{"name": "semver", "version": "7.8.6", "main": true, "renderer": true}
 {"name": "send", "version": "1.2.1", "main": true}
-{"name": "@sentry/hub", "version": "7.120.4", "main": true}
+{"name": "@sentry/core", "version": "11.11.0", "main": true, "renderer": true}
+{"name": "@sentry/hub", "version": "7.120.4", "main": true, "renderer": true}
 {"name": "@sentry/integrations", "version": "7.114.0", "main": true, "renderer": true}
-{"name": "@sentry/minimal", "version": "6.19.7", "main": true}
-{"name": "@sentry/node", "version": "11.9.0", "main": true}
+{"name": "@sentry/minimal", "version": "6.19.7", "main": true, "renderer": true}
 {"name": "@sentry/react", "version": "11.9.0", "renderer": true}
-{"name": "@sentry/replay", "version": "11.9.0", "renderer": true}
-{"name": "@sentry/tracing", "version": "7.120.4", "main": true}
-{"name": "@sentry/types", "version": "10.75.2", "main": true}
-{"name": "@sentry/utils", "version": "8.55.2", "main": true}
+{"name": "@sentry/replay", "version": "11.11.0", "renderer": true}
+{"name": "@sentry/tracing", "version": "7.120.4", "main": true, "renderer": true}
 {"name": "@sentry/vue", "version": "11.8.0", "main": true, "renderer": true}
-{"name": "serialize-error", "version": "13.0.2", "main": true}
+{"name": "serialize-error", "version": "13.1.0", "main": true, "renderer": true}
 {"name": "serve-static", "version": "2.2.1", "main": true}
-{"name": "sha-ts", "version": "0.0.1"}
-{"name": "sha1", "version": "1.1.1"}
-{"name": "shebang-command", "version": "2.0.0"}
-{"name": "shebang-regex", "version": "4.0.0"}
+{"name": "sha-ts", "version": "0.0.1", "main": true, "renderer": true}
+{"name": "sha1", "version": "1.1.1", "main": true, "renderer": true}
+{"name": "shebang-command", "version": "2.0.0", "main": true, "renderer": true}
+{"name": "shebang-regex", "version": "4.0.0", "main": true, "renderer": true}
 {"name": "shell-quote", "version": "1.12.0", "main": true}
-{"name": "shvl", "version": "3.0.2"}
-{"name": "side-channel", "version": "1.1.1"}
-{"name": "signal-exit", "version": "4.1.0"}
-{"name": "simple-node-logger", "version": "21.8.12"}
-{"name": "simple-swizzle", "version": "0.2.4"}
+{"name": "shvl", "version": "3.0.2", "main": true, "renderer": true}
+{"name": "side-channel", "version": "1.1.1", "main": true, "renderer": true}
+{"name": "sign-canvas", "version": "2.1.0", "renderer": true}
+{"name": "signal-exit", "version": "4.1.0", "main": true, "renderer": true}
+{"name": "silly-datetime", "version": "0.1.2", "main": true, "renderer": true}
+{"name": "simple-mind-map", "version": "0.14.0-fix.3", "renderer": true}
+{"name": "simple-sha1", "version": "3.1.0", "main": true, "renderer": true}
+{"name": "simple-swizzle", "version": "0.2.4", "main": true, "renderer": true}
+{"name": "@sinclair/typebox", "version": "0.34.52", "main": true, "renderer": true}
 {"name": "@sindresorhus/is", "version": "8.1.0", "main": true, "renderer": true}
-{"name": "slash", "version": "5.1.0"}
-{"name": "slate", "version": "0.147.4"}
-{"name": "slate-dom", "version": "0.147.3"}
-{"name": "slate-history", "version": "0.144.0"}
-{"name": "slate-react", "version": "0.147.3"}
-{"name": "smart-buffer", "version": "4.2.0"}
+{"name": "slash", "version": "5.1.0", "main": true, "renderer": true}
+{"name": "slate", "version": "0.147.4", "main": true, "renderer": true}
+{"name": "slate-dom", "version": "0.147.3", "main": true, "renderer": true}
+{"name": "slate-history", "version": "0.144.0", "main": true, "renderer": true}
+{"name": "slate-react", "version": "0.147.3", "renderer": true}
+{"name": "smart-buffer", "version": "4.2.0", "main": true, "renderer": true}
+{"name": "smeditor", "version": "0.1.19", "renderer": true}
 {"name": "socket.io", "version": "4.8.4", "main": true, "renderer": true}
 {"name": "socket.io-client", "version": "4.8.4", "main": true, "renderer": true}
-{"name": "socket.io-parser", "version": "4.2.7"}
+{"name": "socket.io-parser", "version": "4.2.7", "main": true, "renderer": true}
 {"name": "@socket.io/component-emitter", "version": "3.1.2", "main": true, "renderer": true}
-{"name": "socks", "version": "2.8.10"}
 {"name": "socks-proxy-agent", "version": "10.1.0", "main": true}
-{"name": "sort-keys", "version": "6.0.1"}
-{"name": "sort-keys-length", "version": "2.0.0"}
-{"name": "sprintf-js", "version": "1.1.3"}
-{"name": "ssl-root-cas", "version": "1.3.1"}
+{"name": "sort-keys", "version": "6.0.1", "main": true, "renderer": true}
+{"name": "sort-keys-length", "version": "2.0.0", "main": true, "renderer": true}
+{"name": "spark-md5", "version": "3.0.2", "main": true, "renderer": true}
+{"name": "sprintf-js", "version": "1.1.3", "main": true, "renderer": true}
+{"name": "ssl-root-cas", "version": "1.3.1", "main": true}
 {"name": "stack-trace", "version": "1.0.0", "main": true, "renderer": true}
-{"name": "static-vpn-check", "version": "1.1.0"}
-{"name": "stream-concat", "version": "2.0.0"}
-{"name": "stream-parser", "version": "0.3.1"}
-{"name": "streamroller", "version": "3.1.5"}
-{"name": "strict-uri-encode", "version": "2.0.0"}
-{"name": "string-builder", "version": "1.0.0"}
-{"name": "string-width", "version": "8.3.0"}
-{"name": "string_decoder", "version": "1.3.0", "main": true}
-{"name": "strip-ansi", "version": "7.2.0"}
-{"name": "strip-dirs", "version": "3.0.0"}
-{"name": "strip-outer", "version": "2.0.0"}
-{"name": "stubborn-fs", "version": "2.0.0"}
-{"name": "styled-components", "version": "6.6.0"}
+{"name": "static-vpn-check", "version": "1.1.0", "main": true, "renderer": true}
+{"name": "stream-parser", "version": "0.3.1", "main": true}
+{"name": "strict-uri-encode", "version": "2.0.0", "main": true, "renderer": true}
+{"name": "string-builder", "version": "1.0.0", "main": true}
+{"name": "string-width", "version": "8.3.0", "main": true, "renderer": true}
+{"name": "string_decoder", "version": "1.3.0", "main": true, "renderer": true}
+{"name": "strip-ansi", "version": "7.2.0", "main": true}
+{"name": "strip-final-newline", "version": "4.0.0", "main": true, "renderer": true}
+{"name": "strip-outer", "version": "2.0.0", "main": true, "renderer": true}
+{"name": "stubborn-fs", "version": "2.0.0", "main": true}
+{"name": "styled-components", "version": "6.6.0", "main": true, "renderer": true}
+{"name": "superagent", "version": "10.4.2", "main": true, "renderer": true}
 {"name": "supports-color", "version": "11.0.0", "main": true, "renderer": true}
+{"name": "svg-inline-react", "version": "3.2.1", "main": true, "renderer": true}
 {"name": "@svgdotjs/svg.js", "version": "3.2.8", "renderer": true}
 {"name": "swiper", "version": "14.3.0", "renderer": true}
 {"name": "@sxzz/popperjs-es", "version": "2.11.8", "renderer": true}

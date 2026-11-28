@@ -1,11 +1,11 @@
-{"name": "q", "version": "1.5.1"}
-{"name": "qrcode", "version": "1.5.4", "main": true}
-{"name": "qrcode-reader", "version": "1.0.4"}
-{"name": "qrcode.react", "version": "4.2.0"}
-{"name": "qrcode.vue", "version": "3.11.0"}
+{"name": "q", "version": "1.5.1", "main": true, "renderer": true}
+{"name": "qiniu-js", "version": "3.4.4", "main": true, "renderer": true}
+{"name": "qrcode-reader", "version": "1.0.4", "main": true, "renderer": true}
+{"name": "qrcode.react", "version": "4.2.0", "main": true, "renderer": true}
+{"name": "qrcode.vue", "version": "3.11.0", "renderer": true}
 {"name": "qs", "version": "6.16.1", "main": true, "renderer": true}
-{"name": "query-string", "version": "9.5.1", "main": true}
-{"name": "querystringify", "version": "2.2.0"}
-{"name": "queue-microtask", "version": "1.2.3"}
+{"name": "query-string", "version": "10.0.0", "main": true, "renderer": true}
+{"name": "querystringify", "version": "2.2.0", "main": true, "renderer": true}
+{"name": "queue-microtask", "version": "1.2.3", "main": true, "renderer": true}
 {"name": "quill", "version": "2.0.3", "renderer": true}
-{"name": "quill-delta", "version": "5.1.0"}
+{"name": "quill-delta", "version": "5.1.0", "main": true, "renderer": true}

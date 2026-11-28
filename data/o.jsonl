@@ -1,10 +1,19 @@
-{"name": "oauth-sign", "version": "0.9.0"}
-{"name": "object-assign", "version": "4.1.1", "main": true}
-{"name": "object-hash", "version": "3.0.0"}
-{"name": "object-inspect", "version": "1.13.4"}
-{"name": "object-keys", "version": "1.1.1"}
-{"name": "object.getownpropertydescriptors", "version": "2.1.9"}
-{"name": "on-line", "version": "0.1.1"}
-{"name": "one-time", "version": "1.0.0"}
+{"name": "oauth-sign", "version": "0.9.0", "main": true, "renderer": true}
+{"name": "object-assign", "version": "4.1.1", "main": true, "renderer": true}
+{"name": "object-hash", "version": "3.0.0", "main": true, "renderer": true}
+{"name": "object-inspect", "version": "1.13.4", "main": true, "renderer": true}
+{"name": "object-keys", "version": "1.1.1", "main": true, "renderer": true}
+{"name": "object.getownpropertydescriptors", "version": "2.1.9", "main": true, "renderer": true}
+{"name": "@ohos-ports-electron/napi-rs-canvas", "version": "1.0.2-electron-oh.5", "main": true}
+{"name": "@ohos-ports-electron/once", "version": "1.4.1-electron-oh.0", "main": true, "renderer": true}
+{"name": "@ohos-ports-electron/open", "version": "11.0.4-electron-oh.0", "main": true}
+{"name": "@ohos-ports-electron/vscode-oniguruma", "version": "2.0.1-electron-oh.0", "main": true, "renderer": true}
+{"name": "openapi-types", "version": "12.1.3", "main": true, "renderer": true}
+{"name": "@opentelemetry/api", "version": "1.10.0", "main": true, "renderer": true}
+{"name": "@opentelemetry/exporter-metrics-otlp-proto", "version": "0.301.2", "main": true, "renderer": true}
+{"name": "@opentelemetry/exporter-trace-otlp-proto", "version": "0.301.2", "main": true, "renderer": true}
+{"name": "@opentelemetry/sdk-trace-base", "version": "2.12.0", "main": true, "renderer": true}
 {"name": "opentype.js", "version": "2.0.0", "main": true, "renderer": true}
-{"name": "ot-json1", "version": "1.0.2"}
+{"name": "ora", "version": "10.0.0", "main": true}
+{"name": "original-fs", "version": "1.2.0", "main": true}
+{"name": "ot-json1", "version": "1.0.2", "main": true, "renderer": true}

@@ -1,37 +1,39 @@
 {"name": "@dabh/diagnostics", "version": "2.0.9", "main": true, "renderer": true}
 {"name": "@datarangers/sdk-electron", "version": "2.1.2", "main": true}
-{"name": "date-fns", "version": "4.4.0"}
+{"name": "date-fns", "version": "4.4.0", "main": true, "renderer": true}
 {"name": "date-format", "version": "4.0.14", "main": true}
 {"name": "dateformat", "version": "5.0.5", "main": true, "renderer": true}
 {"name": "dayjs", "version": "1.11.23", "main": true, "renderer": true}
-{"name": "debounce-fn", "version": "7.0.0", "main": true}
-{"name": "debug", "version": "4.4.3", "main": true}
+{"name": "debug", "version": "4.4.3", "main": true, "renderer": true}
 {"name": "decimal.js", "version": "10.6.0", "main": true, "renderer": true}
 {"name": "decimal.js-light", "version": "2.5.1", "main": true, "renderer": true}
 {"name": "decode-uri-component", "version": "0.5.1", "main": true, "renderer": true}
 {"name": "decompress-response", "version": "10.0.0", "main": true}
-{"name": "decompress-tar", "version": "4.1.1", "main": true}
 {"name": "decompress-tarbz2", "version": "4.1.1", "main": true}
-{"name": "decompress-targz", "version": "4.1.1", "main": true}
-{"name": "decompress-unzip", "version": "4.0.1", "main": true}
 {"name": "deepmerge", "version": "4.3.1", "main": true, "renderer": true}
-{"name": "define-properties", "version": "1.2.1", "main": true}
+{"name": "define-properties", "version": "1.2.1", "main": true, "renderer": true}
 {"name": "del", "version": "9.0.1", "main": true}
+{"name": "delay", "version": "7.0.0", "main": true, "renderer": true}
 {"name": "delayed-stream", "version": "1.0.0", "main": true}
+{"name": "devtools-protocol", "version": "0.0.1744848", "main": true, "renderer": true}
 {"name": "diff", "version": "9.0.0", "main": true, "renderer": true}
 {"name": "dijkstrajs", "version": "1.0.3", "main": true, "renderer": true}
 {"name": "dingtalk-stream", "version": "2.1.6-beta.1", "main": true}
-{"name": "disposablestack", "version": "1.1.8", "main": true}
+{"name": "diskusage-ng", "version": "1.0.4", "main": true}
+{"name": "disposablestack", "version": "1.1.8", "main": true, "renderer": true}
 {"name": "@dnd-kit/core", "version": "6.3.1", "renderer": true}
 {"name": "@dnd-kit/sortable", "version": "10.0.0", "renderer": true}
 {"name": "@dnd-kit/utilities", "version": "3.2.2", "renderer": true}
+{"name": "dns-socket", "version": "4.2.2", "main": true}
 {"name": "docx", "version": "9.14.0", "main": true, "renderer": true}
 {"name": "docx-preview", "version": "0.4.1", "renderer": true}
+{"name": "docxtemplater", "version": "3.71.1", "main": true, "renderer": true}
 {"name": "dom-to-image", "version": "2.6.0", "main": true, "renderer": true}
 {"name": "dompurify", "version": "3.4.17", "renderer": true}
 {"name": "dot-prop", "version": "10.2.0", "main": true, "renderer": true}
-{"name": "download", "version": "8.0.0", "main": true}
+{"name": "dplayer", "version": "1.27.1", "renderer": true}
 {"name": "driver.js", "version": "1.10.2", "renderer": true}
 {"name": "du", "version": "1.0.0", "main": true}
-{"name": "dunder-proto", "version": "1.0.1", "main": true}
+{"name": "dunder-proto", "version": "1.0.1", "main": true, "renderer": true}
 {"name": "duplexer3", "version": "1.0.0", "main": true}
+{"name": "duplexify", "version": "4.1.3", "main": true, "renderer": true}

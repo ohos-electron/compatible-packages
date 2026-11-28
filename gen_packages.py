@@ -8,8 +8,8 @@
 
 合并规则：所有文件的所有行按包名分组，取「生成时间」最新的一行（时间相同时命令行里靠后的文件优先）；
 最新一行「状态 = 通过」才收录，版本取这一行的。所以同一个包后来验证失败会被移出，新版本验证通过会替换旧版本。
-进程字段：取该包同一版本、带「主进程 / 渲染进程」列的最新一行，「是」写成 main / renderer = true；
-「否」只表示当次没有在那个进程验证，不写字段（搜索页显示「—」），不当作不兼容。
+进程字段：取该包同一版本、带「主进程 / 渲染进程」列的最新一行，「是」或「可用」写成 main / renderer = true；
+其他值不写字段（搜索页显示「—」），不据此推断兼容性。
 
 用法：python3 gen_packages.py <xlsx> [<xlsx> ...] [--repo owner/name] [--electron 34]
 """
@@ -36,7 +36,7 @@ COL_TIME = "生成时间"
 COL_MAIN = "主进程"
 COL_RENDERER = "渲染进程"
 PASS_STATUS = "通过"
-YES = "是"
+AVAILABLE_VALUES = {"是", "可用"}
 PROCESS_FIELDS = (("main", COL_MAIN, "主进程"), ("renderer", COL_RENDERER, "渲染进程"))
 NO_TIME = datetime.min.replace(tzinfo=timezone.utc)
 LETTERS = list("abcdefghijklmnopqrstuvwxyz") + ["0-9"]
@@ -125,7 +125,7 @@ def read_packages(xlsx_paths):
         p = {"name": name, "version": r["version"]}
         proc = processes.get((name, r["version"]))
         for field, _, _ in PROCESS_FIELDS:
-            if proc and proc[1][field] == YES:
+            if proc and proc[1][field] in AVAILABLE_VALUES:
                 p[field] = True
         packages.append(p)
 
@@ -255,6 +255,7 @@ const packages = fs.readFileSync('data/l.jsonl', 'utf8')
 ```
 
 每条记录有 `name`、`version`；已确认可在对应进程使用时，还有 `"main": true`（主进程）/ `"renderer": true`（渲染进程）。没有这两个字段表示进程未标注，不代表不兼容。
+导入时，进程列的「是」和「可用」均识别为已确认可用，其他值不生成兼容标记。
 
 ## 🔧 数据更新
 
