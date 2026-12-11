@@ -1,0 +1,56 @@
+data/o.jsonl
+  s_c512eb62784a48::t_8ad8627cd3d7ee 12
+data/index.json
+  h_87d637c0c75619 3,21,27
+  s_c512eb62784a48::t_8ad8627cd3d7ee 2,4,24,29
+data/r.jsonl
+  s_c512eb62784a48::t_8ad8627cd3d7ee 5,7,9,11,13,15,22
+gen_packages.py
+  s_c512eb62784a48::t_84b7c2b62ec8ad 6,9-10,109-110,113,115-116,118-119,122,125-127,134-136,145,157-160,162,177-178,210,218-219,234,263,271-272,301
+data/l.md
+  s_c512eb62784a48::t_8ad8627cd3d7ee 35
+  h_87d637c0c75619 1
+data/t.md
+  s_c512eb62784a48::t_8ad8627cd3d7ee 1,8,10,31-43,61,64,66,70,72,74-76,79
+data/t.jsonl
+  s_c512eb62784a48::t_8ad8627cd3d7ee 2,4,25-37,55,58,60,64,66,68-70,73
+data/l.jsonl
+  s_c512eb62784a48::t_8ad8627cd3d7ee 29
+README.md
+  s_c512eb62784a48::t_8ad8627cd3d7ee 31,36,93
+  h_87d637c0c75619 7,15-16,28,34,56,85,94
+data/r.md
+  h_87d637c0c75619 1
+  s_c512eb62784a48::t_8ad8627cd3d7ee 11,13,15,17,19,21,28
+data/o.md
+  s_c512eb62784a48::t_8ad8627cd3d7ee 1,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.13",
+  "base_commit_sha": "57f043e738cbe61f2d8ee525aef8ce166a007a2f",
+  "prompts": {},
+  "humans": {
+    "h_87d637c0c75619": {
+      "author": "liumeng <liumeng12@huawei.com>",
+      "overridden": {
+        "s_c512eb62784a48": 11
+      }
+    }
+  },
+  "sessions": {
+    "s_c512eb62784a48": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262c0-0569-7711-afc1-6edb7bb5b970",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "liumeng <liumeng12@huawei.com>",
+      "custom_attributes": {
+        "stats_models": {"gpt-6.2-sol":{"additions":111,"deletions":49}},
+        "stats_total_additions": 111,
+        "stats_total_deletions": 49
+      }
+    }
+  }
+}
