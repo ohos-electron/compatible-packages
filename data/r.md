@@ -1,4 +1,4 @@
-# 字母 R 开头的兼容包（58 个）
+# 字母 R 开头的兼容包（60 个包，65 条版本记录）
 
 > [← 返回首页](../README.md)
 
@@ -8,17 +8,24 @@
 | `@radix-ui/react-alert-dialog` | 1.2.1 | 渲染进程 |
 | `@radix-ui/react-dialog` | 1.3.1 | 渲染进程 |
 | `@radix-ui/react-dropdown-menu` | 2.2.1 | 渲染进程 |
+| `@radix-ui/react-dropdown-menu` | 2.2.4 | 渲染进程 |
 | `@radix-ui/react-popover` | 1.3.1 | 渲染进程 |
+| `@radix-ui/react-popover` | 1.3.4 | 渲染进程 |
 | `@radix-ui/react-progress` | 1.2.1 | 渲染进程 |
+| `@radix-ui/react-select` | 2.4.4 | 主进程、渲染进程 |
 | `@radix-ui/react-switch` | 1.4.1 | 渲染进程 |
+| `@radix-ui/react-switch` | 1.4.4 | 主进程、渲染进程 |
 | `@radix-ui/react-tabs` | 1.2.1 | 渲染进程 |
+| `@radix-ui/react-tabs` | 1.2.4 | 渲染进程 |
 | `@radix-ui/react-tooltip` | 1.4.1 | 渲染进程 |
+| `@radix-ui/react-tooltip` | 1.4.4 | 渲染进程 |
 | `ramda` | 0.32.0 | 主进程、渲染进程 |
 | `rawheaders2obj` | 0.0.2 | 主进程、渲染进程 |
 | `react` | 19.3.1 | 主进程、渲染进程 |
 | `react-dom` | 19.3.1 | 主进程、渲染进程 |
 | `react-helmet` | 6.1.0 | 渲染进程 |
 | `react-hot-toast` | 2.6.1 | 渲染进程 |
+| `react-hotkeys-hook` | 5.4.0 | 渲染进程 |
 | `react-i18next` | 17.1.9 | 主进程、渲染进程 |
 | `react-intl` | 12.1.6 | 主进程、渲染进程 |
 | `react-is` | 19.3.1 | 主进程、渲染进程 |

@@ -9,6 +9,7 @@
 {"name": "@ohos-ports-electron/open", "version": "11.0.4-electron-oh.0", "main": true}
 {"name": "@ohos-ports-electron/vscode-oniguruma", "version": "2.0.1-electron-oh.0", "main": true, "renderer": true}
 {"name": "openapi-types", "version": "12.1.3", "main": true, "renderer": true}
+{"name": "@openim/shared", "version": "0.1.0", "main": true, "renderer": true}
 {"name": "@opentelemetry/api", "version": "1.10.0", "main": true, "renderer": true}
 {"name": "@opentelemetry/exporter-metrics-otlp-proto", "version": "0.301.2", "main": true, "renderer": true}
 {"name": "@opentelemetry/exporter-trace-otlp-proto", "version": "0.301.2", "main": true, "renderer": true}

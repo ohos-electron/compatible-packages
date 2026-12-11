@@ -1,5 +1,7 @@
 {"name": "tailwind-merge", "version": "3.7.0", "main": true, "renderer": true}
+{"name": "tailwindcss", "version": "4.3.5", "main": true, "renderer": true}
 {"name": "@tanstack/hotkeys", "version": "0.30.0", "main": true, "renderer": true}
+{"name": "@tanstack/react-query", "version": "5.108.7", "main": true, "renderer": true}
 {"name": "@tanstack/virtual-core", "version": "3.19.11", "main": true, "renderer": true}
 {"name": "@tanstack/vue-query", "version": "5.104.5", "main": true, "renderer": true}
 {"name": "tar-stream", "version": "3.2.2", "main": true}
@@ -20,6 +22,19 @@
 {"name": "tiny-typed-emitter", "version": "2.1.0", "main": true, "renderer": true}
 {"name": "tinymce", "version": "8.10.1", "renderer": true}
 {"name": "@tinymce/tinymce-vue", "version": "6.3.0", "renderer": true}
+{"name": "@tiptap/core", "version": "3.35.2", "renderer": true}
+{"name": "@tiptap/extension-document", "version": "3.35.2", "main": true, "renderer": true}
+{"name": "@tiptap/extension-hard-break", "version": "3.35.2", "main": true, "renderer": true}
+{"name": "@tiptap/extension-highlight", "version": "3.35.2", "main": true, "renderer": true}
+{"name": "@tiptap/extension-history", "version": "3.35.2", "renderer": true}
+{"name": "@tiptap/extension-horizontal-rule", "version": "3.35.2", "main": true, "renderer": true}
+{"name": "@tiptap/extension-mention", "version": "3.35.2", "main": true, "renderer": true}
+{"name": "@tiptap/extension-paragraph", "version": "3.35.2", "renderer": true}
+{"name": "@tiptap/extension-subscript", "version": "3.35.2", "renderer": true}
+{"name": "@tiptap/extension-text", "version": "3.35.2", "main": true, "renderer": true}
+{"name": "@tiptap/extension-text-align", "version": "3.35.2", "main": true, "renderer": true}
+{"name": "@tiptap/extension-underline", "version": "3.35.2", "main": true, "renderer": true}
+{"name": "@tiptap/extensions", "version": "3.35.2", "main": true, "renderer": true}
 {"name": "tmp", "version": "0.2.7", "main": true}
 {"name": "to-buffer", "version": "1.2.2", "main": true, "renderer": true}
 {"name": "toa-net", "version": "1.5.4", "main": true}
@@ -37,14 +52,23 @@
 {"name": "@types/adm-zip", "version": "0.6.0", "main": true}
 {"name": "@types/async-retry", "version": "1.4.9", "main": true}
 {"name": "@types/dompurify", "version": "3.2.0", "main": true, "renderer": true}
+{"name": "@types/fluent-ffmpeg", "version": "2.1.28"}
 {"name": "@types/js-yaml", "version": "4.0.9", "main": true, "renderer": true}
 {"name": "@types/lodash", "version": "4.17.27", "main": true}
+{"name": "@types/lodash-es", "version": "4.17.12", "main": true, "renderer": true}
 {"name": "@types/lodash.debounce", "version": "4.0.9", "main": true}
+{"name": "@types/lodash.throttle", "version": "4.1.9", "main": true, "renderer": true}
 {"name": "@types/lru-cache", "version": "7.10.10", "main": true, "renderer": true}
 {"name": "@types/mailparser", "version": "3.9.0", "main": true, "renderer": true}
 {"name": "@types/markdown-it", "version": "14.2.0", "main": true}
+{"name": "@types/md5", "version": "2.3.6", "main": true, "renderer": true}
 {"name": "@types/nedb", "version": "1.8.16", "main": true, "renderer": true}
+{"name": "@types/node", "version": "26.6.11", "renderer": true}
 {"name": "@types/qrcode", "version": "1.5.6", "main": true, "renderer": true}
+{"name": "@types/react", "version": "19.3.3", "main": true, "renderer": true}
+{"name": "@types/react-dom", "version": "19.3.0", "main": true, "renderer": true}
+{"name": "@types/react-syntax-highlighter", "version": "15.5.13", "main": true, "renderer": true}
 {"name": "@types/semver", "version": "7.8.0", "main": true}
 {"name": "@types/url-parse", "version": "1.4.11", "main": true}
+{"name": "@types/uuid", "version": "11.0.0", "main": true, "renderer": true}
 {"name": "@types/which", "version": "3.0.4", "main": true}

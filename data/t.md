@@ -1,11 +1,13 @@
-# 字母 T 开头的兼容包（50 个）
+# 字母 T 开头的兼容包（74 个）
 
 > [← 返回首页](../README.md)
 
 | 包名 | 版本 | 进程 |
 |------|------|------|
 | `tailwind-merge` | 3.7.0 | 主进程、渲染进程 |
+| `tailwindcss` | 4.3.5 | 主进程、渲染进程 |
 | `@tanstack/hotkeys` | 0.30.0 | 主进程、渲染进程 |
+| `@tanstack/react-query` | 5.108.7 | 主进程、渲染进程 |
 | `@tanstack/virtual-core` | 3.19.11 | 主进程、渲染进程 |
 | `@tanstack/vue-query` | 5.104.5 | 主进程、渲染进程 |
 | `tar-stream` | 3.2.2 | 主进程 |
@@ -26,6 +28,19 @@
 | `tiny-typed-emitter` | 2.1.0 | 主进程、渲染进程 |
 | `tinymce` | 8.10.1 | 渲染进程 |
 | `@tinymce/tinymce-vue` | 6.3.0 | 渲染进程 |
+| `@tiptap/core` | 3.35.2 | 渲染进程 |
+| `@tiptap/extension-document` | 3.35.2 | 主进程、渲染进程 |
+| `@tiptap/extension-hard-break` | 3.35.2 | 主进程、渲染进程 |
+| `@tiptap/extension-highlight` | 3.35.2 | 主进程、渲染进程 |
+| `@tiptap/extension-history` | 3.35.2 | 渲染进程 |
+| `@tiptap/extension-horizontal-rule` | 3.35.2 | 主进程、渲染进程 |
+| `@tiptap/extension-mention` | 3.35.2 | 主进程、渲染进程 |
+| `@tiptap/extension-paragraph` | 3.35.2 | 渲染进程 |
+| `@tiptap/extension-subscript` | 3.35.2 | 渲染进程 |
+| `@tiptap/extension-text` | 3.35.2 | 主进程、渲染进程 |
+| `@tiptap/extension-text-align` | 3.35.2 | 主进程、渲染进程 |
+| `@tiptap/extension-underline` | 3.35.2 | 主进程、渲染进程 |
+| `@tiptap/extensions` | 3.35.2 | 主进程、渲染进程 |
 | `tmp` | 0.2.7 | 主进程 |
 | `to-buffer` | 1.2.2 | 主进程、渲染进程 |
 | `toa-net` | 1.5.4 | 主进程 |
@@ -43,14 +58,23 @@
 | `@types/adm-zip` | 0.6.0 | 主进程 |
 | `@types/async-retry` | 1.4.9 | 主进程 |
 | `@types/dompurify` | 3.2.0 | 主进程、渲染进程 |
+| `@types/fluent-ffmpeg` | 2.1.28 | — |
 | `@types/js-yaml` | 4.0.9 | 主进程、渲染进程 |
 | `@types/lodash` | 4.17.27 | 主进程 |
+| `@types/lodash-es` | 4.17.12 | 主进程、渲染进程 |
 | `@types/lodash.debounce` | 4.0.9 | 主进程 |
+| `@types/lodash.throttle` | 4.1.9 | 主进程、渲染进程 |
 | `@types/lru-cache` | 7.10.10 | 主进程、渲染进程 |
 | `@types/mailparser` | 3.9.0 | 主进程、渲染进程 |
 | `@types/markdown-it` | 14.2.0 | 主进程 |
+| `@types/md5` | 2.3.6 | 主进程、渲染进程 |
 | `@types/nedb` | 1.8.16 | 主进程、渲染进程 |
+| `@types/node` | 26.6.11 | 渲染进程 |
 | `@types/qrcode` | 1.5.6 | 主进程、渲染进程 |
+| `@types/react` | 19.3.3 | 主进程、渲染进程 |
+| `@types/react-dom` | 19.3.0 | 主进程、渲染进程 |
+| `@types/react-syntax-highlighter` | 15.5.13 | 主进程、渲染进程 |
 | `@types/semver` | 7.8.0 | 主进程 |
 | `@types/url-parse` | 1.4.11 | 主进程 |
+| `@types/uuid` | 11.0.0 | 主进程、渲染进程 |
 | `@types/which` | 3.0.4 | 主进程 |

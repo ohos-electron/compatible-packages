@@ -26,5 +26,6 @@
 {"name": "lru_map", "version": "0.4.1", "main": true, "renderer": true}
 {"name": "lsmod", "version": "1.0.0", "main": true}
 {"name": "lucide-react", "version": "1.61.0", "renderer": true}
+{"name": "lucide-react", "version": "1.89.0", "main": true, "renderer": true}
 {"name": "lucide-vue", "version": "0.517.0", "main": true, "renderer": true}
 {"name": "lz4js", "version": "0.2.0", "main": true, "renderer": true}

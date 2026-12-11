@@ -3,11 +3,11 @@
 从一个或多个 Electron 兼容性分析结果 xlsx 生成兼容包数据：
 - data/*.md        Markdown 表格（GitHub 在线浏览）
 - data/*.jsonl     JSONL 格式（命令行 grep/jq 查询，搜索页数据源）
-- data/index.json  索引文件（总数、更新日期、各文件条目数）
+- data/index.json  索引文件（包总数、版本记录总数、更新日期、各文件条目数）
 - README.md        仓库首页
 
-合并规则：所有文件的所有行按包名分组，取「生成时间」最新的一行（时间相同时命令行里靠后的文件优先）；
-最新一行「状态 = 通过」才收录，版本取这一行的。所以同一个包后来验证失败会被移出，新版本验证通过会替换旧版本。
+合并规则：按包名和版本分组，取「生成时间」最新的一行（时间相同时命令行里靠后的文件优先）；
+每个版本的最新一行「状态 = 通过」才收录。同一个包可同时收录多个通过验证的版本。
 进程字段：取该包同一版本、带「主进程 / 渲染进程」列的最新一行，「是」或「可用」写成 main / renderer = true；
 其他值不写字段（搜索页显示「—」），不据此推断兼容性。
 
@@ -106,33 +106,34 @@ def read_rows(xlsx_path):
 
 
 def read_packages(xlsx_paths):
-    latest = {}      # 包名 → (排序键, 行)
-    processes = {}   # (包名, 版本) → (排序键, 带进程列的行)
+    latest = {}      # (包名, 版本) → (排序键, 行)
+    processes = {}   # (包名, 版本) → (排序键, 有进程数据的行)
     for order, path in enumerate(xlsx_paths):
         for r in read_rows(path):
+            package_version = (r["name"], r["version"])
             key = (r["time"], order)
-            if r["name"] not in latest or key >= latest[r["name"]][0]:
-                latest[r["name"]] = (key, r)
+            if package_version not in latest or key >= latest[package_version][0]:
+                latest[package_version] = (key, r)
             if any(r[field] for field, _, _ in PROCESS_FIELDS):
-                pk = (r["name"], r["version"])
-                if pk not in processes or key >= processes[pk][0]:
-                    processes[pk] = (key, r)
+                if package_version not in processes or key >= processes[package_version][0]:
+                    processes[package_version] = (key, r)
 
     packages = []
-    for name, (_, r) in latest.items():
+    for package_version, (_, r) in latest.items():
         if r["status"] != PASS_STATUS:
             continue
-        p = {"name": name, "version": r["version"]}
-        proc = processes.get((name, r["version"]))
+        name, version = package_version
+        p = {"name": name, "version": version}
+        proc = processes.get(package_version)
         for field, _, _ in PROCESS_FIELDS:
             if proc and proc[1][field] in AVAILABLE_VALUES:
                 p[field] = True
         packages.append(p)
 
     with_proc = sum(1 for p in packages if any(f in p for f, _, _ in PROCESS_FIELDS))
-    print(f"合并 {len(xlsx_paths)} 个文件：收录 {len(packages)} 个（最新一次结果为「{PASS_STATUS}」），"
-          f"其中有进程信息 {with_proc} 个；未收录 {len(latest) - len(packages)} 个（最新一次结果为失败/受阻/有条件通过）")
-    return sorted(packages, key=lambda p: get_sort_key(p["name"]))
+    print(f"合并 {len(xlsx_paths)} 个文件：收录 {len(packages)} 条版本记录（最新一次结果为「{PASS_STATUS}」），"
+          f"其中 {with_proc} 条有进程信息；未收录 {len(latest) - len(packages)} 条")
+    return packages
 
 
 def process_text(p):
@@ -141,7 +142,7 @@ def process_text(p):
 
 def write_data(packages, electron_versions, repo):
     groups = defaultdict(list)
-    for p in packages:
+    for p in sorted(packages, key=lambda p: (*get_sort_key(p["name"]), p["version"])):
         groups[get_first_letter(p["name"])].append(p)
 
     os.makedirs(DATA_DIR, exist_ok=True)
@@ -153,8 +154,12 @@ def write_data(packages, electron_versions, repo):
         entries = groups.get(letter)
         if not entries:
             continue
+        package_count = len({p["name"] for p in entries})
+        counts = f"{package_count} 个"
+        if package_count != len(entries):
+            counts += f"包，{len(entries)} 条版本记录"
         with open(os.path.join(DATA_DIR, f"{letter}.md"), "w", encoding="utf-8") as f:
-            f.write(f"# 字母 {letter.upper()} 开头的兼容包（{len(entries)} 个）\n\n")
+            f.write(f"# 字母 {letter.upper()} 开头的兼容包（{counts}）\n\n")
             f.write("> [← 返回首页](../README.md)\n\n")
             f.write("| 包名 | 版本 | 进程 |\n")
             f.write("|------|------|------|\n")
@@ -169,7 +174,8 @@ def write_data(packages, electron_versions, repo):
         print(f"  {letter}: {len(entries)}")
 
     index_data = {
-        "total": len(packages),
+        "total": len({p["name"] for p in packages}),
+        "total_versions": len(packages),
         "last_updated": str(date.today()),
         "electron_versions": electron_versions,
         "repo": repo,
@@ -201,7 +207,7 @@ def write_readme(index_data):
 
 ## 📊 统计摘要
 
-> 更新日期：{index_data['last_updated']} | 兼容包总数：**{index_data['total']:,}**
+> 更新日期：{index_data['last_updated']} | 兼容包总数：**{index_data['total']:,}** | 版本记录总数：**{index_data['total_versions']:,}**
 
 ## 🔍 在线查询
 
@@ -209,8 +215,8 @@ def write_readme(index_data):
 
 **按字母浏览**（GitHub Markdown 表格）：
 
-| 字母 | 包数量 | 浏览表格 |
-|------|--------|---------|
+| 字母 | 版本记录数 | 浏览表格 |
+|------|------------|---------|
 {letter_rows}
 
 > 💡 在表格页面中可使用浏览器 `Ctrl+F` 搜索包名。
@@ -225,7 +231,7 @@ def write_readme(index_data):
 ├── index.html               # GitHub Pages 搜索页
 ├── gen_packages.py          # 数据生成脚本
 └── data/
-    ├── index.json           # 索引（总条目数、各文件条目数）
+    ├── index.json           # 索引（包总数、版本记录总数、各文件记录数）
     ├── *.md                 # Markdown 表格（GitHub 在线浏览）
     └── *.jsonl              # JSONL 格式（命令行 grep/jq 查询）
 ```
@@ -254,6 +260,7 @@ const packages = fs.readFileSync('data/l.jsonl', 'utf8')
   .trim().split('\\n').map(JSON.parse);
 ```
 
+每条记录对应一个包的一个版本。同一个包有多个通过验证的版本时，每个版本各占一行。
 每条记录有 `name`、`version`；已确认可在对应进程使用时，还有 `"main": true`（主进程）/ `"renderer": true`（渲染进程）。没有这两个字段表示进程未标注，不代表不兼容。
 导入时，进程列的「是」和「可用」均识别为已确认可用，其他值不生成兼容标记。
 
@@ -261,7 +268,8 @@ const packages = fs.readFileSync('data/l.jsonl', 'utf8')
 
 ```bash
 # 1. 准备新的分析结果 xlsx（sheet「{SHEET_NAME}」，含「{COL_STATUS}」「{COL_NAME}」「{COL_VERSION}」「{COL_TIME}」列，可选「{COL_MAIN}」「{COL_RENDERER}」列）
-# 2. 把历次分析结果 xlsx 全部传入（新结果追加在最后）：每个包取「{COL_TIME}」最新的一行，状态为「{PASS_STATUS}」才收录
+# 2. 把历次分析结果 xlsx 全部传入（新结果追加在最后）
+#    每个包的每个版本取「{COL_TIME}」最新的一行，状态为「{PASS_STATUS}」才收录
 python3 gen_packages.py <xlsx> [<xlsx> ...] --repo {repo} --electron {ev_arg}
 # 3. 提交
 git add -A && git commit -m "update: 更新兼容包列表"
@@ -290,7 +298,7 @@ def main():
     electron_versions = [v.strip() for v in args.electron.split(",") if v.strip()]
     index_data = write_data(packages, electron_versions, args.repo)
     write_readme(index_data)
-    print(f"Done: {index_data['total']} packages, {len(index_data['files'])} files")
+    print(f"Done: {index_data['total']} packages, {index_data['total_versions']} versions, {len(index_data['files'])} files")
 
 
 if __name__ == "__main__":

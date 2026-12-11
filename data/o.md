@@ -1,4 +1,4 @@
-# 字母 O 开头的兼容包（19 个）
+# 字母 O 开头的兼容包（20 个）
 
 > [← 返回首页](../README.md)
 
@@ -15,6 +15,7 @@
 | `@ohos-ports-electron/open` | 11.0.4-electron-oh.0 | 主进程 |
 | `@ohos-ports-electron/vscode-oniguruma` | 2.0.1-electron-oh.0 | 主进程、渲染进程 |
 | `openapi-types` | 12.1.3 | 主进程、渲染进程 |
+| `@openim/shared` | 0.1.0 | 主进程、渲染进程 |
 | `@opentelemetry/api` | 1.10.0 | 主进程、渲染进程 |
 | `@opentelemetry/exporter-metrics-otlp-proto` | 0.301.2 | 主进程、渲染进程 |
 | `@opentelemetry/exporter-trace-otlp-proto` | 0.301.2 | 主进程、渲染进程 |
